@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference Engineering Guardian, please cite this repository and the exact commit used."
+title: "Engineering Guardian"
+type: software
+authors:
+  - family-names: "Hanif"
+    given-names: "Muh Adib Aulia"
+repository-code: "https://github.com/Muh-Adib/engineering-guardian"
+license: MIT

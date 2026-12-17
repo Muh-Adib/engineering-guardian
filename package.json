@@ -1,0 +1,22 @@
+{
+  "name": "engineering-guardian-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Local-first engineering governance toolkit (canonical development workspace)",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "integrations/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check:foundation": "node tests/check-foundation.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muh-Adib/engineering-guardian.git"
+  }
+}
